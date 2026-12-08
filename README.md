@@ -1,4 +1,4 @@
-# customer_analytics
+# Customer_analytics
 Customer behavior analisis using Python, SQL and Poweer Bi
 A professional `README.md` is often the first thing a recruiter or hiring manager looks at. It should prove you can not only code but also communicate the "why" behind your data.
 
